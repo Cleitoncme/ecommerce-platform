@@ -1,0 +1,47 @@
+﻿:root {
+  color-scheme: light;
+  --background: #faf8f5;
+  --text: #242424;
+  --muted: #595959;
+  --border: #ddd8d1;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+}
+main {
+  display: grid;
+  align-content: center;
+  min-height: 100svh;
+  max-width: 48rem;
+  margin: auto;
+  padding: 2rem;
+}
+h1 {
+  max-width: 12ch;
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+p {
+  max-width: 56ch;
+  line-height: 1.7;
+}
+.eyebrow {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+a {
+  width: fit-content;
+  color: inherit;
+  text-underline-offset: 0.25em;
+}
+:focus-visible {
+  outline: 3px solid #36332f;
+  outline-offset: 4px;
+}

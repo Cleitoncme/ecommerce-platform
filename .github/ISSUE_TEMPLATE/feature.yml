@@ -1,0 +1,32 @@
+name: Feature / tarefa
+description: Trabalho com critérios de aceite e verificações
+body:
+  - type: input
+    id: phase
+    attributes:
+      label: Fase do roadmap
+      placeholder: 'phase:1'
+    validations:
+      required: true
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objetivo e contexto
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Critérios de aceite
+      description: Inclua evidências observáveis, segurança, testes e acessibilidade quando aplicável.
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependências, riscos e decisões pendentes
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validação executada
+      description: Preencher ao concluir, com comandos e resultados reais.
