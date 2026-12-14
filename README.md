@@ -57,6 +57,3 @@ Os testes atualmente cobrem somente a resposta health e a criação do módulo b
 
 Consulte `AGENTS.md` e `docs/` antes de implementar. O roadmap permanece incremental; checkout, pagamento, ERP, autenticação completa, catálogo e deploy estão fora da fase 0.
 
-## Referência funcional
-
-https://adorattab.com.br/ — referência de funcionalidades, não fonte de código, imagens, textos ou identidade. Dados da empresa, domínio, catálogo real, regras fiscais/comerciais e provedores seguem pendentes.
